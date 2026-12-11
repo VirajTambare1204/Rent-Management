@@ -58,3 +58,7 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+# Ignore Firebase configs for public repository
+android/app/google-services.json
+lib/firebase_options.dart
+ios/Runner/GoogleService-Info.plist
