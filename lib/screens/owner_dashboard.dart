@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import '../models/app_models.dart';
 import '../services/firestore_service.dart';
@@ -210,7 +210,7 @@ class _OwnerDashboardState extends State<OwnerDashboard> {
             child: ListView.separated(
               shrinkWrap: true,
               itemCount: expiringAgreements.length,
-              separatorBuilder: (_, __) => const Divider(),
+              separatorBuilder: (_, _) => const Divider(),
               itemBuilder: (_, i) {
                 final ag = expiringAgreements[i];
                 final flat = flatMap[ag.flatId];

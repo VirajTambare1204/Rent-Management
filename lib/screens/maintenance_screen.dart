@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import '../models/app_models.dart';
 import '../services/firestore_service.dart';
@@ -75,7 +75,7 @@ class _MaintenanceScreenState extends State<MaintenanceScreen> {
 
                   // Property selector
                   DropdownButtonFormField<PropertyModel>(
-                    value: selectedProp,
+                    initialValue: selectedProp,
                     decoration: InputDecoration(
                       labelText: m ? 'इमारत निवडा' : 'Select Property',
                       border: const OutlineInputBorder(),
@@ -99,7 +99,7 @@ class _MaintenanceScreenState extends State<MaintenanceScreen> {
 
                   // Optional Flat selector (Building-wide or specific flat)
                   DropdownButtonFormField<FlatModel?>(
-                    value: selectedFlat,
+                    initialValue: selectedFlat,
                     decoration: InputDecoration(
                       labelText: m ? 'फ्लॅट (ऐच्छिक)' : 'Flat (Optional)',
                       border: const OutlineInputBorder(),
@@ -182,7 +182,7 @@ class _MaintenanceScreenState extends State<MaintenanceScreen> {
 
                   // Who paid
                   DropdownButtonFormField<String>(
-                    value: paidBy,
+                    initialValue: paidBy,
                     decoration: InputDecoration(
                       labelText: m ? 'पैसे कोणी भरले?' : 'Paid By',
                       border: const OutlineInputBorder(),

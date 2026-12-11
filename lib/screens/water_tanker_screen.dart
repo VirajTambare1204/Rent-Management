@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import '../models/app_models.dart';
 import '../services/firestore_service.dart';
@@ -112,7 +112,7 @@ class _WaterTankerScreenState extends State<WaterTankerScreen> {
 
                   // Property selector
                   DropdownButtonFormField<PropertyModel>(
-                    value: selectedProp,
+                    initialValue: selectedProp,
                     decoration: InputDecoration(
                       labelText: m ? 'इमारत निवडा' : 'Select Property',
                       border: const OutlineInputBorder(),
@@ -186,7 +186,7 @@ class _WaterTankerScreenState extends State<WaterTankerScreen> {
 
                   // Who Paid?
                   DropdownButtonFormField<String>(
-                    value: paidBy,
+                    initialValue: paidBy,
                     decoration: InputDecoration(
                       labelText: m ? 'पैसे कोणी भरले?' : 'Paid By',
                       border: const OutlineInputBorder(),
@@ -244,7 +244,7 @@ class _WaterTankerScreenState extends State<WaterTankerScreen> {
 
                   // Split Mode
                   DropdownButtonFormField<String>(
-                    value: splitMode,
+                    initialValue: splitMode,
                     decoration: InputDecoration(
                       labelText: m ? 'विभागणी प्रकार' : 'Split Method',
                       border: const OutlineInputBorder(),
